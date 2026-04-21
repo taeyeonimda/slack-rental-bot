@@ -1,0 +1,21 @@
+# ==========================================
+# 1. PostgreSQL 데이터베이스 설정
+# ==========================================
+DB_USER=postgres
+DB_HOST=localhost
+DB_NAME=postgres
+DB_PASSWORD=
+DB_PORT=
+
+# ==========================================
+# 2. Slack 앱 인증 토큰 (다음 단계에서 채울 예정)
+# ==========================================
+SLACK_BOT_TOKEN=
+SLACK_SIGNING_SECRET=
+SLACK_APP_TOKEN=
+
+
+# 관리자 알림을 받을 슬랙 ID (멤버 ID 또는 채널 ID)
+ADMIN_NOTIFICATION_ID=
+
+ADMIN_IDS=
